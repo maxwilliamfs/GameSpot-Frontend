@@ -1,0 +1,17 @@
+.gamecard-main {
+    background-color: #f4f4f6;
+    min-height: 20rem;
+    width: 100%;
+    max-width: 60rem;
+}
+
+.gamecard-box {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+}
+
+.game-image {
+    max-width: 35rem;
+}
