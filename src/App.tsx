@@ -1,7 +1,8 @@
+import Login from './pages/user/login/Login'
 
 function App() {
   return (
-    <h1>GameSpot</h1>
+    <Login />
   )
 }
 

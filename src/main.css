@@ -1,11 +1,13 @@
 * {
+    src: url(./assets/fonts/Kageno.otf);
+    font-family: "Kageno";
     padding: 0;
     box-sizing: border-box;
     margin: 0;
-    background-color: #f4f4f6;
 }
 h1 {
-    font-family: "Kageno";
-    src: url(./assets/fonts/Kageno.otf);
-    font-size: 4rem;
+    font-size: 3rem;
+}
+h2 {
+    font-size: 2rem;
 }
