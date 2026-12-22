@@ -1,17 +1,66 @@
 .gamecard-main {
+    display: flex;
+    align-self: center;
     background-color: #f4f4f6;
-    min-height: 20rem;
+    min-height: 14rem;
     width: 100%;
-    max-width: 60rem;
+    max-width: 80rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 0.1rem solid #aaaaac;
+    margin-top: 2rem
 }
 
 .gamecard-box {
-    align-items: center;
+    width: 100%;
+    max-width: 80rem;
+    align-items: flex-start;
     display: flex;
     flex-direction: row;
     gap: 3rem;
 }
 
+.gamecard-informations{
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.store {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.subinformations{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.prices-information{
+    padding-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.stores-information{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
 .game-image {
-    max-width: 35rem;
+    max-width: 35rem
+}
+
+.cart-button {
+    color: #45936c;
+    stroke-width: 0rem;
+}
+
+.cart-button:disabled {
+    color: #760000;
 }
