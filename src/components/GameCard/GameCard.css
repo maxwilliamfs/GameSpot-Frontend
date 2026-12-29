@@ -2,13 +2,13 @@
     display: flex;
     align-self: center;
     background-color: #f4f4f6;
-    min-height: 14rem;
+    min-height: 15rem;
     width: 100%;
     max-width: 100rem;
     overflow: hidden;
     border-radius: 1rem;
     border: 0.1rem solid #aaaaac;
-    margin-top: 2rem
+    margin-top: 1.5rem
 }
 
 .gamecard-box {
@@ -63,11 +63,12 @@
     max-width: 30rem
 }
 
-.cart-button {
+.game-cart-button {
     color: #45936c;
+    border-radius: 0.2rem;
     stroke-width: 0rem;
 }
 
-.cart-button:disabled {
+.game-cart-button:disabled {
     color: #760000;
 }

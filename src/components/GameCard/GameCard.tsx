@@ -36,20 +36,20 @@ function GameCard(props: GameCardProps){
                     <div className='stores-information'>
                         <div className='store'>
                             <p><strong>Steam: {props.prices.Steam.price>-1 ? `R$ ${props.prices.Steam.price}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={props.prices.Steam.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <button className='game-cart-button' disabled={props.prices.Steam.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                             
                         </div>
                         <div className='store'>
                             <p><strong>GOG: {props.prices.GOG.price>-1 ? `R$ ${props.prices.GOG.price}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={props.prices.GOG.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <button className='game-cart-button' disabled={props.prices.GOG.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                         <div className='store'>
                             <p><strong>Epic Games: {props.prices.EpicGames.price>-1 ? `R$ ${props.prices.EpicGames.price}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={props.prices.EpicGames.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <button className='game-cart-button' disabled={props.prices.EpicGames.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                         <div className='store'>
                             <p><strong>Green Man Gaming: {props.prices.GreenManGaming.price>-1 ? `R$ ${props.prices.GreenManGaming.price}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={props.prices.GreenManGaming.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <button className='game-cart-button' disabled={props.prices.GreenManGaming.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                     </div>
                 </div>
