@@ -1,17 +1,21 @@
 import './GameCard.css'
 import { ShoppingCartPlus } from 'lucide-react'
 
+interface StorePrice {
+    price: number
+}
+
 interface GameCardProps {
     key: string,
     title : string,
-    image_url : string,
+    thumb : string,
     developer : string,
     allTimeCheapestPrice : string,
-    prices : {
-        steam ?: string,
-        gog ?: string,
-        epicGames ?: string,
-        greenManGaming ?: string
+    prices: {
+        Steam: StorePrice
+        GOG: StorePrice
+        EpicGames: StorePrice
+        GreenManGaming: StorePrice
     }
 }
 
@@ -19,7 +23,7 @@ function GameCard(props: GameCardProps){
     return(
         <article className='gamecard-main'>
             <div className='gamecard-box'>
-                <img className='game-image' src={props.image_url} alt={`Capa de ${props.title}`}/>
+                <img className='game-image' src={props.thumb} alt={`Capa de ${props.title}`}/>
                 <div className='gamecard-informations'>
                     <h2 className='title'>{props.title}</h2>
                     <div className='subinformations'>
@@ -31,21 +35,21 @@ function GameCard(props: GameCardProps){
                     <h3><strong>Preços Atuais</strong></h3>
                     <div className='stores-information'>
                         <div className='store'>
-                            <p><strong>Steam: {props.prices.steam ? `R$ ${props.prices.steam}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={!props.prices.steam}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <p><strong>Steam: {props.prices.Steam.price>-1 ? `R$ ${props.prices.Steam.price}` : 'Indisponível'}</strong></p>
+                            <button className='cart-button' disabled={props.prices.Steam.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                             
                         </div>
                         <div className='store'>
-                            <p><strong>GOG: {props.prices.gog ? `R$ ${props.prices.gog}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={!props.prices.gog}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <p><strong>GOG: {props.prices.GOG.price>-1 ? `R$ ${props.prices.GOG.price}` : 'Indisponível'}</strong></p>
+                            <button className='cart-button' disabled={props.prices.GOG.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                         <div className='store'>
-                            <p><strong>Epic Games: {props.prices.epicGames ? `R$ ${props.prices.epicGames}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={!props.prices.epicGames}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <p><strong>Epic Games: {props.prices.EpicGames.price>-1 ? `R$ ${props.prices.EpicGames.price}` : 'Indisponível'}</strong></p>
+                            <button className='cart-button' disabled={props.prices.EpicGames.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                         <div className='store'>
-                            <p><strong>Green Man Gaming: {props.prices.greenManGaming ? `R$ ${props.prices.greenManGaming}` : 'Indisponível'}</strong></p>
-                            <button className='cart-button' disabled={!props.prices.greenManGaming}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
+                            <p><strong>Green Man Gaming: {props.prices.GreenManGaming.price>-1 ? `R$ ${props.prices.GreenManGaming.price}` : 'Indisponível'}</strong></p>
+                            <button className='cart-button' disabled={props.prices.GreenManGaming.price<0}> <ShoppingCartPlus size={20} strokeWidth={2}/> </button>
                         </div>
                     </div>
                 </div>
