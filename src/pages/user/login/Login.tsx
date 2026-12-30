@@ -10,7 +10,7 @@ function Login(){
                         <input id='username' placeholder='Usuario'/>
                     </div>
                     <div className='input-group'>
-                        <input id='password' placeholder='Senha'/>
+                        <input id='password' type='password' placeholder='Senha'/>
                     </div>
                 </form>
                 <button className='login-button'> Logar</button>
