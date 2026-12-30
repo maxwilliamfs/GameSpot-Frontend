@@ -1,6 +1,16 @@
 import './Register.css'
+import { useState } from 'react'
 
 function register(){
+    const [username,setUsername] = useState('')
+    const [email,setEmail] = useState('')
+    const [password,setPassword] = useState('')
+    const [confirmPassword,setConfirmPassword] = useState('')
+
+    async function verifyRegister() {
+        
+    }
+
     return(
         <main className='register-page'>
             <div className='register-box'>
@@ -22,7 +32,6 @@ function register(){
                 <button className='register-button'> Cadastrar</button>
             </div>
         </main>
-        
     )
 }
 
